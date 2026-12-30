@@ -1,0 +1,11 @@
+study,case,method,nodes,steps,trial_count,min_trial_MPa,min_step,min_stage,min_committed_MPa
+dense FD equivalence,F3_D4,strong2,40,48,192,25.744165204218923,48,4,25.75149968852002
+dense FD equivalence,F3_D4,strong2,120,48,192,25.785095074567053,48,4,25.79243266526096
+Alloy 617 reported histories,D0_norton,green_sqrt,160,524,2096,8.840268854776664,524,4,8.840268872603378
+Alloy 617 refinement checks,D0_norton,green_sqrt,160,1048,4192,8.840268869415016,1048,4,8.840268871632624
+Alloy 617 refinement checks,D0_norton,green_sqrt,320,1048,4192,8.840268937829203,1048,4,8.840268940046817
+Alloy 617 refinement checks,D0_norton,green_physical,160,1048,4192,8.84026886933535,1048,4,8.840268871547137
+Alloy 617 reported histories,D0_combined,green_sqrt,160,524,2096,8.756390700356139,524,4,8.756390717030245
+Alloy 617 refinement checks,D0_combined,green_sqrt,160,1048,4192,8.756390714137934,1048,4,8.756390716212337
+Alloy 617 refinement checks,D0_combined,green_sqrt,320,1048,4192,8.756390782622498,1048,4,8.756390784696913
+Alloy 617 refinement checks,D0_combined,green_physical,160,1048,4192,8.756390714071033,1048,4,8.756390716140121

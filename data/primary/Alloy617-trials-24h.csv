@@ -1,0 +1,9 @@
+protocol,history,group,RK4_trials,minimum_MPa,step,stage
+nominal,secondary,original_757,2096,8.840268854776664,524,4
+nominal,combined,original_757,2096,8.756390700356139,524,4
+2_6h_plateau,secondary,additional,2096,8.924326113028581,524,4
+2_6h_plateau,combined,additional,2096,8.849750677621081,524,4
+anchor_zero,secondary,additional,2096,8.840268854776664,524,4
+anchor_zero,combined,additional,2096,8.759085641875894,524,4
+anchor_0.2h,secondary,additional,2096,8.840268854776664,524,4
+anchor_0.2h,combined,additional,2096,8.776753760087214,524,4

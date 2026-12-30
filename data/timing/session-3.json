@@ -1,0 +1,337 @@
+{
+  "session": 3,
+  "seed": 20261216,
+  "python": "3.13.18",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "psutil": "7.2.2",
+  "threadpoolctl": "3.6.0",
+  "pools": [
+    {
+      "internal_api": "openblas",
+      "version": "0.3.34.106.0",
+      "num_threads": 1,
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "internal_api": "openblas",
+      "version": "0.3.31.dev",
+      "num_threads": 1,
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "OS": "Windows-11-10.0.26300-SP0",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-1265U",
+  "logical_CPUs": 12,
+  "physical_CPUs": 10,
+  "power_scheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "order_sha256": "0bbb6fd6f728ed4f7e8a555d54c17f0e42ab2aff320ad0778d422187c2db5da8",
+  "solver_sha256": "5bf96f750c1342d3cdd69a1a2c46ba3e160d48b4c1ded2dbaa72f5f1632339f2",
+  "program_sha256": "a8ac5c0f214ea50778db9725924295a26d1ec37862b0305ba0dcf5b0587f6140",
+  "preparation": {
+    "utc": "2026-12-14T23:03:15.031+00:00",
+    "AC": true,
+    "battery_pct": 11,
+    "reported_MHz": 1826.0,
+    "available_MB": 1634
+  },
+  "idle_samples_pct": [
+    8.4,
+    8.9,
+    8.9
+  ],
+  "blocks": [
+    {
+      "utc": "2026-12-14T23:03:21.046+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1646,
+      "block": 0,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:03:32.485+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1826.0,
+        "available_MB": 1653
+      },
+      "timed_s": 11.224996799981454,
+      "process_s": 10.921875,
+      "system_busy_pct": 16.065044400840424,
+      "other_cpu_est_pct": 8.003690462421552
+    },
+    {
+      "utc": "2026-12-14T23:03:32.519+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1651,
+      "block": 1,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:03:43.679+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1826.0,
+        "available_MB": 1654
+      },
+      "timed_s": 11.030849300004775,
+      "process_s": 10.625,
+      "system_busy_pct": 15.9985935302391,
+      "other_cpu_est_pct": 8.028598218471636
+    },
+    {
+      "utc": "2026-12-14T23:03:43.681+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1654,
+      "block": 2,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:03:54.665+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1826.0,
+        "available_MB": 1646
+      },
+      "timed_s": 10.857495799980825,
+      "process_s": 10.5625,
+      "system_busy_pct": 17.412935323383085,
+      "other_cpu_est_pct": 9.405354181473584
+    },
+    {
+      "utc": "2026-12-14T23:03:54.668+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1646,
+      "block": 3,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:04:05.683+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1826.0,
+        "available_MB": 1624
+      },
+      "timed_s": 10.883941400003096,
+      "process_s": 10.59375,
+      "system_busy_pct": 18.226074566655488,
+      "other_cpu_est_pct": 10.175730230393318
+    },
+    {
+      "utc": "2026-12-14T23:04:05.685+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1624,
+      "block": 4,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:04:16.467+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1508.0,
+        "available_MB": 1661
+      },
+      "timed_s": 10.661548099938955,
+      "process_s": 10.046875,
+      "system_busy_pct": 15.553121577256247,
+      "other_cpu_est_pct": 7.727881221898958
+    },
+    {
+      "utc": "2026-12-14T23:04:16.469+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1659,
+      "block": 5,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:04:27.248+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1826.0,
+        "available_MB": 1606
+      },
+      "timed_s": 10.646947100030957,
+      "process_s": 10.359375,
+      "system_busy_pct": 15.522677661896678,
+      "other_cpu_est_pct": 7.482415716711133
+    },
+    {
+      "utc": "2026-12-14T23:04:27.250+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1606,
+      "block": 6,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:04:38.604+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1826.0,
+        "available_MB": 1634
+      },
+      "timed_s": 11.220504700017045,
+      "process_s": 10.90625,
+      "system_busy_pct": 17.872389523479868,
+      "other_cpu_est_pct": 9.818853121033806
+    },
+    {
+      "utc": "2026-12-14T23:04:38.606+00:00",
+      "AC": true,
+      "battery_pct": 11,
+      "reported_MHz": 1826.0,
+      "available_MB": 1634,
+      "block": 7,
+      "pools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.106.0",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "internal_api": "openblas",
+          "version": "0.3.31.dev",
+          "num_threads": 1,
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "end": {
+        "utc": "2026-12-14T23:04:49.928+00:00",
+        "AC": true,
+        "battery_pct": 11,
+        "reported_MHz": 1508.0,
+        "available_MB": 1631
+      },
+      "timed_s": 11.189972700005455,
+      "process_s": 10.84375,
+      "system_busy_pct": 15.026026604973973,
+      "other_cpu_est_pct": 6.9982648930017355
+    }
+  ],
+  "complete": true,
+  "quiet_start": true,
+  "final": {
+    "utc": "2026-12-14T23:04:49.932+00:00",
+    "AC": true,
+    "battery_pct": 11,
+    "reported_MHz": 1508.0,
+    "available_MB": 1631
+  },
+  "raw_sha256": "1a21a4f4f9c139c23b6a6ca436df589b2fdcad97a766c9aa1fdeb514850f3935"
+}

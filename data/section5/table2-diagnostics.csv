@@ -1,0 +1,15 @@
+source,observable,value,unit
+Esposito C,"Initial pressure, Lame compliance",59.23930287295842,MPa
+Esposito C,"Initial pressure, published reduction",57.927788776387935,MPa
+Esposito C,First resolved marker,361.66287264523237,h
+Esposito C,Last resolved marker,9808.149405772496,h
+Esposito D,"Plane stress vs zero resultant, maximum absolute difference",0.013367584591119197,MPa
+Esposito D,"Pressure reduction on releasing hub, assembly",4.86762702397596,%
+Esposito D,"Pressure reduction on releasing hub, 10000 h",8.173091970158797,%
+You,Maximum stationary stress difference at 40 nodes,2.5336659281833818,kPa
+You,Duration,55734.213296469155,h
+You,"Bore radial creep strain, graded B",-0.07494949127125632,1
+You,"Bore radial creep strain, uniform B",-0.14293471974845057,1
+Nejad,Maximum stationary stress difference at 40 nodes,0.3056044834579552,kPa
+Chen,"Peak axial discrepancy radius, millimetre convention",19.658774373259053,mm
+Chen,"Maximum axial discrepancy, millimetre convention",9.133442232576925,MPa

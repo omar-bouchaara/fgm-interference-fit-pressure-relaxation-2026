@@ -1,0 +1,4 @@
+# Preserve archived bytes on Windows and Unix for SHA-256 verification.
+* -text
+*.png binary
+*.npz binary

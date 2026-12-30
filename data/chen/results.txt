@@ -1,0 +1,21 @@
+Maximum absolute discrepancies from digitized markers (MPa)
+nodes   axial coefficient    Fig2      Fig3      Fig4      Fig7      Fig9
+   40   E(r) original       0.12957   0.70068   9.12986  25.39010   2.12880
+   40   E0 diagnostic       0.14080   0.12017   0.03873   0.04673   0.22914
+   80   E(r) original       0.12736   0.67066   9.13349  25.38949   2.12262
+   80   E0 diagnostic       0.14737   0.11385   0.02723   0.04707   0.22465
+  161   E(r) original       0.12669   0.67213   9.13437  25.38942   2.12113
+  161   E0 diagnostic       0.14919   0.11248   0.02806   0.04713   0.22342
+  321   E(r) original       0.12672   0.67248   9.13462  25.38942   2.12078
+  RMS (MPa)                 0.06792   0.40050   5.52713  19.49722   1.55626
+  max reconstructed |axial strain| at 100 h: 0.000000e+00 internal, 0.000000e+00 external
+  max shift on tightening time tolerance: 6.77e-09 MPa
+  Fig. 4 final interior point: 27.49256 vs 18.35793 MPa
+  Fig. 7 endpoints: -42.66531, -76.61557 MPa
+  321   E0 diagnostic       0.14930   0.11211   0.02829   0.04730   0.22310
+  RMS (MPa)                 0.04942   0.04343   0.01230   0.02645   0.09032
+  max reconstructed |axial strain| at 100 h: 5.059801e-05 internal, 2.277549e-04 external
+  max shift on tightening time tolerance: 3.81e-09 MPa
+  Fig. 4 final interior point: 18.35210 vs 18.35793 MPa
+  Fig. 7 endpoints: -32.20699, -51.17904 MPa
+E0 diagnostic breaks graded plane strain. Its agreement cannot establish the authors' code.

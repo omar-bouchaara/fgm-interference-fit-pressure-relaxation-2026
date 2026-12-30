@@ -1,0 +1,25 @@
+study,replays,RK4_trial_pressures,minimum_trial_pressure_MPa,case_at_minimum,method_at_minimum,nodes_per_body_at_minimum,steps_in_run_at_minimum,step_at_minimum,stage_at_minimum
+principal,20,11520,12.4608132088,F3_D1,green,80,144,144,4
+matched-rate,80,69120,14.1979832097,target1_F1_D1,green,80,144,144,4
+free-hub,40,34560,12.2825639128,F3_D1,green,80,144,144,4
+modulus-anchor,60,34560,12.4608176797,F3_D1_inner,green,120,144,144,4
+refined restrained control,20,23040,12.4608751574,F3_D1,green,120,288,288,4
+first-interval split,120,78720,12.4608132088,F3_D1_split2,green,80,145,145,4
+adapted literature comparison,2,1152,16.9859957440,F1_D3,green,40,144,144,4
+selected finer grid,4,9216,15.2042132634,F2_D1,green,120,576,576,4
+worked graded-material comparison,4,3456,13.1451773511,uniform,green,80,144,144,4
+four-case grid study,192,50688,14.2613870382,F2_D1,strong2,20,12,12,4
+local comparator to MAPDL,22,8832,13.4512843307,F4_D1,strong2,80,48,48,4
+mesh and time comparison,18,10368,13.4742452369,F4_D1,green,129,144,144,4
+equilibrium residual,3,1728,16.3874342439,F4_D4,green,320,144,144,4
+timing configuration,56,10080,24.4363265879,F3_D4,strong2_factorized,20,12,12,4
+spatial reference,1,4608,25.7983604882,F3_D4,green,513,1152,1152,4
+refined reference,2,13824,25.7983604906,F3_D4,green,1025,1152,1152,4
+FD Richardson grids,3,13824,25.7962273197,F3_D4,strong2_factorized,201,1152,1152,4
+first endpoint,100,400,17.7704928526,F3_D1_L3,green,80,1,1,4
+dense FD equivalence,2,384,25.7441652042,F3_D4,strong2,40,48,48,4
+Alloy 617 reported histories (norton),1,2096,8.8402688548,D0_norton,green_sqrt,160,524,524,4
+Alloy 617 refinement checks (norton),3,12576,8.8402688693,D0_norton,green_physical,160,1048,1048,4
+Alloy 617 reported histories (combined),1,2096,8.7563907004,D0_combined,green_sqrt,160,524,524,4
+Alloy 617 refinement checks (combined),3,12576,8.7563907141,D0_combined,green_physical,160,1048,1048,4
+All coupled-fit replays,757,409424,8.7563907004,D0_combined,green_sqrt,160,524,524,4

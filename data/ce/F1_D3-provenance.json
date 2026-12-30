@@ -1,0 +1,63 @@
+{
+  "case": "F1_D3",
+  "levels": [
+    {
+      "nodes": 80,
+      "substeps": 1,
+      "deck_sha256": "6bf000be02684f1b0ae861b199bb7a42d1e43044fd7108983cc7413e46a7b0ca",
+      "source": "output/mapdl_n80_log8_24_20261116/F1_D3_N80_L24",
+      "original_deck_sha256": "efaeda9e9e9c47bc98ca73d164496510fb216301e447035cd7204fabd6f1aee6",
+      "original_history_sha256": "1345d99df3e26bc028d89a58f774c8b7bfbb46cf1a06acc00774e71657810ebe",
+      "mode": "archived nodal fields",
+      "fields_sha256": "1962d81473192024fcb8a6967e477782a87f65e8c5bb768c4eeac7eace4930d4"
+    },
+    {
+      "nodes": 129,
+      "substeps": 1,
+      "deck_sha256": "f5241546d17892471fe02cd9e83d6feae3e708cfdd4e9accdc576081814bc98a",
+      "source": "revised/mapdl/F1_D3",
+      "original_deck_sha256": "88b682937dde5e6a4ea59eccd00d2e3499a6c9fc0e36a1e962c79ee9d3e501a0",
+      "original_history_sha256": "e60ded329347ec0de792e2d9177f66ece5e126bf1ad20877cf2ab875d5364180",
+      "mode": "archived binary result",
+      "rst_sha256": "883cd249152c454ffeab9d13154a188b7471ad8b4bf37b79981d8debc1d9eafd"
+    },
+    {
+      "nodes": 257,
+      "substeps": 1,
+      "deck_sha256": "12f55de4a5dec2df174920392b761c44b23ebc75f59b7244069adf421f60e26f",
+      "source": "revised/mapdl_refined/F1_D3_mesh",
+      "original_deck_sha256": "9bbaa8b55f3cc35203ef19fa76e92d26650bc51e53e452a9db97b82ef72a25e0",
+      "original_history_sha256": "1bfdb485e3d7ea86cdfb52828b1e1cfb37c34460edaf4f6f060b8aa419ad3148",
+      "mode": "archived binary result",
+      "rst_sha256": "f701fc7bbe28d569da7ce2adf224144783c2b7d5952caae42861659d2422114f"
+    },
+    {
+      "nodes": 129,
+      "substeps": 2,
+      "deck_sha256": "008857c07625a8a5731c6df2d26cce957f9f33285d78ad51fc7877c993d97203",
+      "source": "revised/mapdl_refined/F1_D3_time",
+      "original_deck_sha256": "9d81a7ac705cc0cc3173f30e2ef96276b9ee35f4184987d04c12831fff8c3b7e",
+      "original_history_sha256": "21ec2be31337701dbc47ab25b3c5fa4046c3c190f0f58debc6f847f5fb6962ee",
+      "mode": "archived binary result",
+      "rst_sha256": "64c0c31a2043abb9486bcec38cdbf90bc74ff2231c05902469df54c0e98154fe"
+    },
+    {
+      "nodes": 129,
+      "substeps": 4,
+      "deck_sha256": "b14adfb91767c080783357ecedad615ad8deccb4f931eedb3319777d2476c025",
+      "source": "revised/mapdl_refined/F1_D3_time2",
+      "original_deck_sha256": "d86df3c5c917c717ce5545cd2a16298096c822f8c32c8a08c348cfde3cc51128",
+      "original_history_sha256": "8efc38496e2d6b96749324809bdbb77cfaaedfed7c6748ed47b4232d7076fd70",
+      "mode": "archived binary result",
+      "rst_sha256": "6fb6d421b62fe212be446af96b96aaa43b86f00e66b390a80fd7557644c851a6"
+    },
+    {
+      "nodes": 257,
+      "substeps": 4,
+      "deck_sha256": "694655a0b518be7c9fd963995687ca5ebfc803e6d9deee25f506c27c877b0226",
+      "mode": "new solution"
+    }
+  ],
+  "batch_warnings": [],
+  "batch_errors": 0
+}

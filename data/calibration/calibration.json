@@ -1,0 +1,142 @@
+{
+  "material": "Alloy 617, ANL/NDMAS archive, heat not identified",
+  "temperature_C": 900,
+  "source_revision": "5f3753040124b139c90ba697b42cb6f046f19af9",
+  "source_sha256": {
+    "45": "6bbbfc7bbc8e903d857d11150a713df6600940c407d0bff1e31419033a43b5ba",
+    "60": "7da75835faab771c75ca5ecfbfe054302bb984f86e84992979b0ee34770e5346",
+    "75": "803912513e504fabc018d66d9c5edd8d4871b016bc57fbf0493e8be2256e1f58"
+  },
+  "solver": {
+    "stress_ref_mpa": 60.0,
+    "test_stresses_mpa": [
+      45,
+      60,
+      75
+    ],
+    "elastic_E_mpa": 149000.0,
+    "nu": 0.3,
+    "target_initial_peak_mpa": 72.0,
+    "norton": {
+      "n": 4.991093036613796,
+      "secondary_rate_ref_per_h": 0.0035763432329748435,
+      "tc_h": 0.0
+    },
+    "combined": {
+      "n": 4.991093036613796,
+      "secondary_rate_ref_per_h": 0.0035763432329748435,
+      "tc_h": 0.012081981045445904
+    }
+  },
+  "tests": {
+    "45": {
+      "positive_first_time_h": 0.051,
+      "last_time_h": 408.92,
+      "n_unique": 9305,
+      "secondary_slope_1_2h": 0.0008354778118018232,
+      "slope_1_1.5h": 0.0008492357995304556,
+      "slope_1.5_2h": 0.0008307057799911178,
+      "slope_2_6h": 0.0008378053469713331,
+      "individual_tc_h": 0.06183942479923374,
+      "observed_strain_at_1h": 0.0011829411764705882,
+      "norton_rmse_microstrain": 141.54926077417844,
+      "norton_from_zero_rmse_microstrain": 234.40526880462363,
+      "combined_rmse_microstrain": 77.91203169012391,
+      "combined_from_zero_rmse_microstrain": 115.77450599210819
+    },
+    "60": {
+      "positive_first_time_h": 0.0248,
+      "last_time_h": 60.2495,
+      "n_unique": 4437,
+      "secondary_slope_1_2h": 0.0037288736138402856,
+      "slope_1_1.5h": 0.0037435117106369114,
+      "slope_1.5_2h": 0.0037241811203167735,
+      "slope_2_6h": 0.0038496092865274853,
+      "individual_tc_h": 0.0028124264424179615,
+      "observed_strain_at_1h": 0.004128666666666667,
+      "norton_rmse_microstrain": 198.84743597726396,
+      "norton_from_zero_rmse_microstrain": 377.6631903542731,
+      "combined_rmse_microstrain": 77.14672324309794,
+      "combined_from_zero_rmse_microstrain": 124.19221286307848
+    },
+    "75": {
+      "positive_first_time_h": 0.0014,
+      "last_time_h": 17.247,
+      "n_unique": 5259,
+      "secondary_slope_1_2h": 0.010639250312098234,
+      "slope_1_1.5h": 0.010521063133901014,
+      "slope_1.5_2h": 0.010785027868353557,
+      "slope_2_6h": 0.010893217358562048,
+      "individual_tc_h": 0.0009142782699291107,
+      "observed_strain_at_1h": 0.011186205882352944,
+      "norton_rmse_microstrain": 149.98116574918018,
+      "norton_from_zero_rmse_microstrain": 369.0252635889898,
+      "combined_rmse_microstrain": 717.6527260067381,
+      "combined_from_zero_rmse_microstrain": 1177.8341569918239
+    }
+  },
+  "leave_one_stress_out": {
+    "45": {
+      "train_mpa": [
+        60,
+        75
+      ],
+      "calibrated_on_train": {
+        "n": 4.698517201237384,
+        "secondary_rate_ref_per_h": 0.003728873613840293,
+        "tc_h": 0.001733446154775232
+      },
+      "norton_rmse_microstrain": 98.96219612202412,
+      "norton_from_zero_rmse_microstrain": 183.2385188457887,
+      "combined_rmse_microstrain": 72.64893538014029,
+      "combined_from_zero_rmse_microstrain": 132.93603444832186
+    },
+    "60": {
+      "train_mpa": [
+        45,
+        75
+      ],
+      "calibrated_on_train": {
+        "n": 4.980763281555517,
+        "secondary_rate_ref_per_h": 0.0035012666924170823,
+        "tc_h": 0.019448028216980506
+      },
+      "norton_rmse_microstrain": 228.3752566289172,
+      "norton_from_zero_rmse_microstrain": 412.3834434578517,
+      "combined_rmse_microstrain": 113.8349525200134,
+      "combined_from_zero_rmse_microstrain": 210.30348985063813
+    },
+    "75": {
+      "train_mpa": [
+        45,
+        60
+      ],
+      "calibrated_on_train": {
+        "n": 5.199690349794225,
+        "secondary_rate_ref_per_h": 0.003728873613840293,
+        "tc_h": 0.022756877305787775
+      },
+      "norton_rmse_microstrain": 302.3045388853969,
+      "norton_from_zero_rmse_microstrain": 250.0933351995175,
+      "combined_rmse_microstrain": 1533.8788402392513,
+      "combined_from_zero_rmse_microstrain": 2411.6935076309946
+    }
+  },
+  "window_sensitivity": {
+    "2_6h_plateau": {
+      "n": 5.0346757587809945,
+      "secondary_rate_ref_per_h": 0.0036498680314802317,
+      "tc_h": 0.009565603820017433
+    },
+    "anchor_zero": {
+      "n": 4.991093036613796,
+      "secondary_rate_ref_per_h": 0.0035763432329748435,
+      "tc_h": 0.011299887474258082
+    },
+    "anchor_0.2h": {
+      "n": 4.991093036613796,
+      "secondary_rate_ref_per_h": 0.0035763432329748435,
+      "tc_h": 0.006844189509917485
+    }
+  }
+}

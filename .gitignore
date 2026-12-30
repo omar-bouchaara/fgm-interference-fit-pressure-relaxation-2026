@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.zip
+*.sqlite*
+# Replay outputs in the checkout root and legacy example names.
+/new-*
+/new_*/
+/data/timing/output_folder/
+/regenerated/
+# Fixed output names of standalone diagnostics. Preserve other exports.
+/data/chen/axial-comparison.png
+/exports/esposito_diagnostics.json
+/exports/esposito_fea_markers.csv
+/exports/esposito_pressure.csv
+/exports/esposito_pressure_comparison.png
+/exports/graded_hub_checks.json
+/exports/graded_hub_pressure.csv
+/exports/nejad_diagnostics.json
+/exports/nejad_stress_comparison.png
+/exports/nejad_stress_profiles.csv
+/exports/you_diagnostics.json
+/exports/you_stress_comparison.png
+/exports/you_stress_profiles.csv
+/section5-exports/
+/mapdl-run/
+900_*.csv
+*.pdf
+# Optional R5 data stay outside the source commit.
+/data/ce/*.npz
+/data/ce-export/pressures.csv
+/data/mapdl-129/selected-node-histories.csv
+/data/timing/reference-49.csv
+*.db
+*.db3
+*.rst
+*.rdb
+*.7z

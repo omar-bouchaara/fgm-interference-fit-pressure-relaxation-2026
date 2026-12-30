@@ -1,0 +1,36 @@
+{
+  "source_doi": "10.1007/BF00363415",
+  "specimen_thickness_mm": 6.1,
+  "source_and_model_inner_outer_modulus_GPa": [
+    81.5,
+    100.8
+  ],
+  "hub_model_radii_mm": [
+    50.0,
+    100.0
+  ],
+  "shaft_model_radii_mm": [
+    25.0,
+    50.02
+  ],
+  "radial_interference_mm": 0.02,
+  "hub_power_law_exponent": 0.30662367438147653,
+  "source_reconstructed_inner_outer_modulus_GPa": [
+    81.49810572356421,
+    100.7896136501642
+  ],
+  "max_abs_profile_difference_GPa_1001_normalized_positions": 3.369709359498941,
+  "production_graded_assembly_final_pressure_MPa": [
+    14.9340305019729,
+    14.039883809456983
+  ],
+  "production_uniform_assembly_final_pressure_MPa": [
+    13.90877245522388,
+    13.145182088702931
+  ],
+  "graded_retained_fraction": 0.940126900611473,
+  "max_abs_pressure_change_combined_refinement_MPa": 2.5794132696432825e-06,
+  "max_abs_green_strong2_difference_refined_grid_MPa": 0.006438105129971561,
+  "max_compatibility_residual_mm_production": 6.938893903907228e-18,
+  "max_radial_traction_residual_MPa_production": 6.632041805497879e-15
+}

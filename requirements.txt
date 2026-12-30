@@ -1,0 +1,8 @@
+-r requirements/replay.txt
+
+# Generate MAPDL inputs and run the full test suite.
+ansys-mapdl-core==0.74.1
+
+# Collect fresh serial timings.
+psutil==7.2.2
+threadpoolctl==3.6.0

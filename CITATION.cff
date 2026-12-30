@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: software
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Green/RK4 calculations and offline checks for contact-pressure relaxation
+  in functionally graded interference fits. Original numerical results are
+  available under CC BY 4.0 as described in DATA-LICENSE.md.
+keywords:
+  - interference fits
+  - functionally graded materials
+  - creep
+  - contact pressure
+  - Runge-Kutta
+repository-code: "https://github.com/omar-bouchaara/fgm-interference-fit-pressure-relaxation-2026"
+title: "Green/RK4 solvers and verification data for functionally graded interference fits"
+message: "If you use this software or the accompanying data, please cite the article accepted by Applied Mechanics."
+authors:
+  - family-names: Bouchaara
+    given-names: Omar
+preferred-citation:
+  type: article
+  journal: "Applied Mechanics"
+  status: in-press
+  title: "A Semi-Analytical Green/RK4 Method for Contact-Pressure Relaxation in Functionally Graded Interference Fits"
+  authors:
+    - family-names: Bouchaara
+      given-names: Omar
+    - family-names: Laghzale
+      given-names: Nor Eddine

@@ -1,0 +1,55 @@
+{
+  "case": "F4_D3",
+  "levels": [
+    {
+      "nodes": 80,
+      "substeps": 1,
+      "deck_sha256": "b4b96a5d5a3cad8bde14a5a66afbee54a29e58e671e7ec3360d116c72d271cd5",
+      "source": "output/f4_mapdl_n80_log8_24_20261116/F4_D3_N80_M144",
+      "original_deck_sha256": "067d95acfbd0d72deb84da0c332e9d7324ab2b32e3ff10d5514fd8bdb52db573",
+      "original_history_sha256": "142c29b481977f600febf9d1863cf71488ed7232d844e7a474d292b9a4101799",
+      "mode": "archived nodal fields",
+      "fields_sha256": "c3076be66cd29e62dab71e7850a746e9a995cb34d14b6cc70bcaa84f54a5d093"
+    },
+    {
+      "nodes": 129,
+      "substeps": 1,
+      "deck_sha256": "0a08bbfcad7e42bd4f3e0b2b7cc2783eb8ebef0f37b357c66c82db2a8e1c416c",
+      "source": "output/new-family-mapdl-local/F4_D3",
+      "original_deck_sha256": "37dccdca1754a9a4b5c9d7a2ebc611e09c49ed6e270789e3d30c34b99d7431ac",
+      "original_history_sha256": "7ab7171c8e3b7ca29f486e95496546d8369a055ba400a60e0b8258b79c4bfd26",
+      "mode": "archived binary result",
+      "rst_sha256": "b44e5ebef5c801d9991f1863ad1bc412f5d54dd6490c971a0c2acfaef161d2eb"
+    },
+    {
+      "nodes": 257,
+      "substeps": 1,
+      "deck_sha256": "fadaadd53d9f97316bc4f8e1884c9d04398e4f1422eddbe9383985425ad504e9",
+      "mode": "new solution"
+    },
+    {
+      "nodes": 129,
+      "substeps": 2,
+      "deck_sha256": "144d1f5f54bfadae4490ead26d9db449d61d65a2f79daa66fbf08acac9232940",
+      "mode": "new solution"
+    },
+    {
+      "nodes": 129,
+      "substeps": 4,
+      "deck_sha256": "de2d63d1fb3fedea26c532156466fd0aa516a857d708b0a2f1589709d78fd897",
+      "source": "output/new-family-mapdl-t4/F4_D3",
+      "original_deck_sha256": "d23dc1b34930ee1d781388c20ebc26c2f8729ede4e5ae664b8a6c611c42971ad",
+      "original_history_sha256": "caef0f6b6f94c7d2a9ce8498046452fc36edb38f4b0160e967894cba75f2ef4b",
+      "mode": "archived binary result",
+      "rst_sha256": "7e82c73eaeb9950835a7472458bea63bd7fe4331aa8d76f8fd03f277a54c9215"
+    },
+    {
+      "nodes": 257,
+      "substeps": 4,
+      "deck_sha256": "10373567c4831e209daf003776172b12e5d4a04d6e5607475d7899166d1d4dfd",
+      "mode": "new solution"
+    }
+  ],
+  "batch_warnings": [],
+  "batch_errors": 0
+}

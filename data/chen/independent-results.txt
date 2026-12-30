@@ -1,0 +1,20 @@
+25 nodes, graded E(r)
+  Fig. 2, 3, 4, 7, 9 max errors (MPa) 0.126720 0.672612 9.134690 25.389425 2.120657
+  Peak total axial strain at 100 h, internal 1.05032e-19, external 1.6263e-19
+25 nodes, E0 diagnostic
+  Fig. 2, 3, 4, 7, 9 max errors (MPa) 0.149389 0.111999 0.028364 0.047342 0.222993
+  Peak total axial strain at 100 h, internal 5.05957e-05, external 0.00022773
+41 nodes, graded E(r)
+  Fig. 2, 3, 4, 7, 9 max errors (MPa) 0.126720 0.672612 9.134690 25.389425 2.120657
+  Peak total axial strain at 100 h, internal 1.06726e-19, external 1.76183e-19
+41 nodes, E0 diagnostic
+  Fig. 2, 3, 4, 7, 9 max errors (MPa) 0.149389 0.111999 0.028364 0.047342 0.222993
+  Peak total axial strain at 100 h, internal 5.05962e-05, external 0.000227741
+65 nodes, graded E(r)
+  Fig. 2, 3, 4, 7, 9 max errors (MPa) 0.126720 0.672612 9.134690 25.389425 2.120657
+  Peak total axial strain at 100 h, internal 8.22681e-20, external 2.03288e-19
+  Maximum change vs 41 nodes = 2.02e-10 MPa
+65 nodes, E0 diagnostic
+  Fig. 2, 3, 4, 7, 9 max errors (MPa) 0.149389 0.111999 0.028364 0.047342 0.222993
+  Peak total axial strain at 100 h, internal 5.05982e-05, external 0.000227757
+  Maximum change vs 41 nodes = 1.3e-10 MPa

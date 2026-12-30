@@ -1,0 +1,6 @@
+case_id,model,steps,trials,minimum_MPa,minimum_step,minimum_stage
+C,von Mises,1550,6200,18.656059742699203,1550,4
+C,Tresca,1550,6200,17.25236397780086,1550,4
+D,Plane stress,5800,23200,9.720272365695132,5800,4
+D,Zero axial resultant,5800,23200,9.729546267822032,5800,4
+D,Both restrained,5800,23200,10.595528561911701,5800,4
