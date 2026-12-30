@@ -68,14 +68,14 @@ The independent trial replay in `data/checks/extra-trials.csv` covers 103,680 st
 
 ### Timing records
 
-**Table S4.** The November campaign used Python 3.14.6. The three later serial replications used Python 3.13.18 with single-threaded OpenBLAS. The November observations are in `data/supplement/Table-S4-original-timings.csv`. The three serial replications are in `data/timing/`. Run `python -B scripts/check_eligibility.py` to verify the tightest target at 13 and 49 common output times.
+[Table S4](../data/timing/README.md) compares Green/RK4 with factorized finite differences (FD) for F3/D4. All 1,344 runs used Python 3.13.18 and single-threaded OpenBLAS. Each of the three sessions covered 24 Green/RK4 and 32 FD configurations, with one first pass and seven warm runs per configuration.
 
-Table S4 covers 32 distinct node-count and time-resolution pairs. Green uses 24 pairs and factorized FD uses all 32, yielding 56 configurations. The three serial sessions in `data/timing/` are additional replications with 1,344 measured runs. Keep these, the original measurements, and the separate timing records in `data/exports/timing.csv` distinct.
+At each target, both the pressure error and the pooled normal-stress error had to meet the tolerance at 13 common output times. We ranked eligible grids by the median of their three warm session medians. Factorized FD was faster at 1%, 0.1% and 0.01%. At 0.001%, Green/RK4 took 0.2248 s on the 80/8 grid and factorized FD took 0.3126 s on the 900/8 grid.
 
     python -B scripts/verify_timing.py
     python -B scripts/check_eligibility.py
 
-The first command uses the Python standard library to verify recorded hashes and schedules and regenerate three summary files in temporary storage. [The timing guide](../data/timing/README.md) describes the protocol and fresh measurements. The second command uses NumPy and SciPy to recheck the tightest F3/D4 target at the original 13 and all 49 common times without benchmarking.
+The first command uses the standard library to check the schedules and file digests, then regenerates `blocks.csv`, `candidates.csv` and `selected.csv` in temporary storage and compares them byte for byte with the archived files. The second uses NumPy and SciPy to check both 0.001% grids at 13 and 49 common output times without measuring run times.
 
 ### Standalone thermal expansion example
 

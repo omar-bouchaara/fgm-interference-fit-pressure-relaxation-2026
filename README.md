@@ -4,6 +4,8 @@ Computational companion to **A Semi-Analytical Green/RK4 Method for Contact-Pres
 
 The [results guide](data/README.md) maps the [main paper](data/README.md#main-paper) and [supplement](data/README.md#supplement) to their figures, input data and checks. Version 1.0.0 documents creep-induced pressure relaxation in revision R5 and includes 20 Green/RK4 pressure histories, five reference histories and 54 constrained-interface comparisons.
 
+[Table S4](data/timing/README.md) reports the three Python 3.13.18 timing sessions for F3/D4. The guide lists all eight results and shows how to reproduce them from the archived runs.
+
 ## Quick check
 
 Run this command from the repository root with Python 3.13 or 3.14. It uses only the standard library and the included code.

@@ -27,7 +27,7 @@ For a quick offline audit without installing packages, use `python -B verify_dat
 | Verify the independent displacement formulation and controls | `python -B data/revision/verify.py new-design` | [Design studies](../data/revision/README.md), including Table S6 |
 | Compare the two adapted Chen hub histories | `python -B src/cylinder_mechanics.py --chen` | [Section 5.1.5 stress differences](CHECKS.md#adapted-chen-comparison) |
 | Check the 24-hour Alloy 617 comparison | `python -B data/slope/verify_slope.py` | [Table S7 inputs](../data/slope/README.md) |
-| Rebuild the timing summaries from their logs | `python -B scripts/verify_timing.py` | [Serial timing records](../data/timing/README.md) |
+| Verify Table S4 against the three Python 3.13.18 session logs | `python -B scripts/verify_timing.py` | [Table S4 and calculation steps](../data/timing/README.md), [selected grids](../data/timing/selected.csv) and [all candidates](../data/timing/candidates.csv) |
 
 See [CHECKS.md](CHECKS.md) for the trial-pressure audits, individual benchmark commands, warm timings and source qualifications. The literature comparisons use the supplied numerical values. The material calculations use the [Ryu coupon results](../data/studies/aa2124-ryu-figure5.csv) and [Rajan composition profile](../data/studies/aa2124-rajan-figure7.csv). All four series are in physical units and can be checked offline.
 
